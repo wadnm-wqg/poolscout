@@ -1,0 +1,13 @@
+{
+  "name": "poolscout",
+  "version": "1.0.0",
+  "description": "PoolScout — an agent that screens Solana pools for traps and opportunities, and writes briefs where every number cites its source.",
+  "type": "module",
+  "bin": { "poolscout": "scout.mjs" },
+  "scripts": {
+    "new": "node scout.mjs new",
+    "watch": "node scout.mjs watch --every 5"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
