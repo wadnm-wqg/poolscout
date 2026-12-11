@@ -1,0 +1,56 @@
+POOLSCOUT - new pool brief
+2026-12-11T21:46:16Z  |  rules: liq>=$2.0K, vol24>=$5.0K, age<48h
+scanned 20 new pools [s1] + 20 trending [s2]; 10 pass the rules, 21 filtered out
+
+LEADS - pass your rules, clean or watch-level book:
+1. CATE  CLEAN  score 0/100
+   liq $1.24M [s1], vol24 $415.4K (0.3x liquidity) [s1]
+   price +3.9% 24h [s1], buys 1495 / sells 1723 [s1], age 138.2d [s1]
+   exit $1K costs 0.16% of price; $10K costs 1.6%
+   https://www.geckoterminal.com/solana/pools/HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3
+2. PONKE  CLEAN  score 0/100
+   liq $976.1K [s1], vol24 $957.0K (1.0x liquidity) [s1]
+   price +58.5% 24h [s1], buys 4783 / sells 4599 [s1], age 1083.7d [s1]
+   exit $1K costs 0.20% of price; $10K costs 2.0%
+   https://www.geckoterminal.com/solana/pools/5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE
+3. STONK  CLEAN  score 0/100
+   liq $914.2K [s1], vol24 $1.16M (1.3x liquidity) [s1]
+   price -14.9% 24h [s1], buys 3491 / sells 2107 [s1], age 128.7d [s1]
+   exit $1K costs 0.22% of price; $10K costs 2.1%
+   https://www.geckoterminal.com/solana/pools/AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg
+4. CLAUDIA  CLEAN  score 0/100
+   liq $469.5K [s1], vol24 $751.1K (1.6x liquidity) [s1]
+   price -18.1% 24h [s1], buys 3822 / sells 3292 [s1], age 65.8d [s1]
+   exit $1K costs 0.42% of price; $10K costs 4.1%
+   https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr
+5. SI  CLEAN  score 0/100
+   liq $457.3K [s1], vol24 $337.3K (0.7x liquidity) [s1]
+   price -1.2% 24h [s1], buys 614 / sells 777 [s1], age 81.3d [s1]
+   exit $1K costs 0.44% of price; $10K costs 4.2%
+   https://www.geckoterminal.com/solana/pools/B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD
+
+WATCH - interesting but carries flags:
+- Punch  WATCH 45/100  liq $348.2K [s1], churn 40.1x [s1], +510.5% 24h [s1]
+  why: 24h volume is 40.1x liquidity; price +510% in 24h
+  https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq
+- パンチ  WATCH 51/100  liq $14.4K [s1], churn 174.4x [s1], +64.1% 24h [s1]
+  why: 24h volume is 174.4x liquidity; liquidity $14.4K; pool is 13.2h old
+  https://www.geckoterminal.com/solana/pools/8M5d7mEbAaGd6TZaQU96M15XHqevJAe8iUdHvdqazdjJ
+- PUNCH  WATCH 51/100  liq $18.2K [s1], churn 41.0x [s1], +16.4% 24h [s1]
+  why: 24h volume is 41.0x liquidity; liquidity $18.2K; pool is 12.7h old
+  https://www.geckoterminal.com/solana/pools/DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM
+- bob  WATCH 53/100  liq $19.9K [s1], churn 38.1x [s1], -72.1% 24h [s1]
+  why: 24h volume is 38.1x liquidity; liquidity $19.9K; price -72% in 24h
+  https://www.geckoterminal.com/solana/pools/AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G
+- MOONCAT  WATCH 55/100  liq $43.2K [s1], churn 112.3x [s1], +334.7% 24h [s1]
+  why: 24h volume is 112.3x liquidity; liquidity $43.2K; price +335% in 24h; pool is 20.7h old
+  https://www.geckoterminal.com/solana/pools/1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH
+
+TRAPS - what your rules kept you out of:
+- BITPE  [X] 64/100  liq $11.4K [s1], vol24 $1.94M = 169.6x [s1]
+  https://www.geckoterminal.com/solana/pools/BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds
+
+sources (all GeckoTerminal/CoinGecko onchain API, fetched 2026-12-11T21:46:16Z):
+  [s1] https://api.geckoterminal.com/api/v2/networks/solana/new_pools?include=base_token
+  [s2] https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?include=base_token
+audit: 46 citations, 2 endpoints, 0 broken
