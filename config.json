@@ -1,0 +1,6 @@
+{
+  "minLiq": 2000,
+  "minVol": 5000,
+  "maxAgeH": 48,
+  "top": 5
+}
